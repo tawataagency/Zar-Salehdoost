@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="272" rx="82" ry="8" fill="#E4E4E7"/>
+  <!-- Stand Collar Cashmere Cape Coat -->
+  <path d="M180 42 L220 42 L224 58 L286 92 L272 246 L236 246 L236 260 L164 260 L164 246 L128 246 L114 92 L176 58 Z" fill="#27272A" stroke="#111113" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Collar Fold -->
+  <path d="M180 42 L200 58 L220 42" stroke="#E4E4E7" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Cape Arm Slits & Tonal Trim -->
+  <path d="M150 112 L145 186" stroke="#71717A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M250 112 L255 186" stroke="#71717A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="200" y1="58" x2="200" y2="260" stroke="#52525B" stroke-width="1.6"/>
+  <circle cx="192" cy="84" r="2.8" fill="#E4E4E7"/>
+  <circle cx="192" cy="118" r="2.8" fill="#E4E4E7"/>
+  <circle cx="192" cy="152" r="2.8" fill="#E4E4E7"/>
+</svg>

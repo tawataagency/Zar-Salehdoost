@@ -1,0 +1,8 @@
+{
+  "name": "زهرا صالح‌دوست",
+  "description": "پیش‌نمایش فروشگاه اینترنتی زهرا صالح‌دوست— عرضه محصولات برند ایرانی، با تمرکز پیشنهادی بر پوشاک زنانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

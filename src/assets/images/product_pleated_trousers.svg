@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="272" rx="68" ry="8" fill="#E4E4E7"/>
+  <!-- High-waisted Tailored Pleated Trousers -->
+  <path d="M158 46 L242 46 L258 264 L208 264 L200 132 L192 264 L142 264 Z" fill="#18181B" stroke="#111113" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Waistband & Belt Loops -->
+  <rect x="158" y="46" width="84" height="16" fill="#27272A" stroke="#111113" stroke-width="2"/>
+  <rect x="172" y="46" width="5" height="16" fill="#52525B"/>
+  <rect x="223" y="46" width="5" height="16" fill="#52525B"/>
+  <circle cx="200" cy="54" r="2.5" fill="#E4E4E7"/>
+  <!-- Tailored Front Pleat Lines -->
+  <line x1="178" y1="64" x2="165" y2="254" stroke="#52525B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="222" y1="64" x2="235" y2="254" stroke="#52525B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Side Slant Pockets -->
+  <path d="M158 72 L168 104" stroke="#71717A" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M242 72 L232 104" stroke="#71717A" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

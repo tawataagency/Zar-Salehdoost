@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="272" rx="74" ry="8" fill="#E4E4E7"/>
+  <!-- Minimalist Hanger -->
+  <path d="M200 28 C200 20 208 18 210 24 C211 28 205 31 200 34 L145 58 L255 58 Z" stroke="#52525B" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+  <!-- Linen Shirt Top -->
+  <path d="M150 56 L178 48 L200 62 L222 48 L250 56 L278 112 L252 122 L240 94 L240 156 L160 156 L160 94 L148 122 L122 112 Z" fill="#F4F4F5" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Collar & Placket -->
+  <path d="M178 48 L200 72 L222 48" stroke="#18181B" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="200" y1="68" x2="200" y2="156" stroke="#A1A1AA" stroke-width="1.6"/>
+  <circle cx="200" cy="84" r="2" fill="#18181B"/>
+  <circle cx="200" cy="106" r="2" fill="#18181B"/>
+  <circle cx="200" cy="128" r="2" fill="#18181B"/>
+  <!-- Wide-leg Linen Trousers -->
+  <path d="M162 156 L238 156 L250 264 L208 264 L200 198 L192 264 L150 264 Z" fill="#27272A" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="174" y1="164" x2="168" y2="256" stroke="#52525B" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="226" y1="164" x2="232" y2="256" stroke="#52525B" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
